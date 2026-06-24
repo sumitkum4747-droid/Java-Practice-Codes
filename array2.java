@@ -1,0 +1,18 @@
+import java.util.*;
+public class array2{
+	public static void main(String args[]){
+		Scanner sc = new Scanner(System.in);
+		System.out.print("How many no.s of names you want to enter :");
+		int size = sc.nextInt();
+		String Names[] = new String[size];
+		//taking input in array
+		for(int i=0;i<Names.length;i++){
+			System.out.print("Enter the Name :");
+			Names[i]=sc.next();
+		}
+		//printing the names
+		for(int i=0;i<size;i++){
+			System.out.println(Names[i]);
+		}
+	}
+}
